@@ -1,0 +1,14 @@
+{
+  "name": "canva-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "cd canva-app && vite",
+    "build": "cd canva-app && vite build",
+    "preview": "cd canva-app && vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.2.4"
+  }
+}
